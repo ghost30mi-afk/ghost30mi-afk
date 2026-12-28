@@ -1,16 +1,13 @@
-## Hi there 👋
+# NovaForge Studio
 
-<!--
-**ghost30mi-afk/ghost30mi-afk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to NovaForge Studio. We build independent apps and tools.
 
-Here are some ideas to get you started:
+## Support NovaForge Studio
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+If you enjoy our work, you can support future development with a crypto donation:
+
+- **Donate via NOWPayments:** https://nowpayments.io/donation/supportnovaforge
+- **USDT (TRC-20):** `TPHzVeBeQajN29G5YUVXdGnQRaPTruWPnT`
+- **TON:** `UQD-afd437qgRwl3LXUAv3eye3ZUNR2ESCirmZlxNWW4R86_`
+
+Thank you for supporting independent development!
